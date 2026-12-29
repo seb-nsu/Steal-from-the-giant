@@ -1,10 +1,10 @@
-# Lizenz: Vorschlag
+# Lizenz: Entscheidung und Alternativen
 
-Stand 29.12.2026. **Die Lizenz wählt Sebastian.** Bis dahin gibt es keine Datei `LICENSE`. Das ist eine Einordnung, keine Rechtsberatung.
+Stand 29.12.2026. **Sebastian hat „Alle Rechte vorbehalten“ gewählt**, der Text steht in [`LICENSE`](../LICENSE). Unten stehen die geprüften Wege. Das ist eine Einordnung, keine Rechtsberatung.
 
 ## Ausgangslage
 
-- Das Repository ist öffentlich und hat keine Lizenz. Damit gilt das normale Urheberrecht: Niemand darf den Inhalt verwenden, verändern oder verbreiten. Ansehen und auf GitHub forken dürfen andere Nutzer trotzdem, das folgt aus den Nutzungsbedingungen von GitHub ([GitHub Docs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)).
+- Das Repository ist öffentlich und hatte bisher keine Lizenz. Damit galt das normale Urheberrecht: Niemand darf den Inhalt verwenden, verändern oder verbreiten. Ansehen und auf GitHub forken dürfen andere Nutzer trotzdem, das folgt aus den Nutzungsbedingungen von GitHub ([GitHub Docs](https://docs.github.com/en/repositories/managing-your-repositorys-settings-and-features/customizing-your-repository/licensing-a-repository)).
 - Das Spiel soll laut Konzept auf Steam verkauft werden.
 - Auch Sleeping Giant, Sonntag, Max against the world, You are not allowed und Two behind the wheel haben keine Lizenzdatei (geprüft am 29.12.2026).
 
@@ -22,29 +22,8 @@ Stand 29.12.2026. **Die Lizenz wählt Sebastian.** Bis dahin gibt es keine Datei
 
 GiantCore ist davon unabhängig. Es gehört demselben Eigentümer und darf deshalb in beiden Spielen stecken. Soll es einmal frei werden, bekommt es im eigenen Repository eine eigene Lizenz.
 
-## Entwurf für `LICENSE` bei „Alle Rechte vorbehalten“
+## Offen
 
-Den Namen des Rechteinhabers trägt Sebastian ein oder nennt ihn.
+Als Rechteinhaber steht in `LICENSE` vorläufig das GitHub-Konto (Annahme). Will Sebastian dort seinen Namen oder eine Firma sehen, wird nur diese Zeile geändert.
 
-```text
-Copyright (c) 2026 [Name des Rechteinhabers]. All rights reserved.
-
-This repository is public so that its development can be followed. No license
-is granted. Except for the rights that GitHub's Terms of Service give to other
-GitHub users (viewing and forking on GitHub), you may not use, copy, modify,
-distribute or sell any part of it without prior written permission.
-
-Third-party components keep their own licenses, listed in licenses/.
-
----
-
-Dieses Repository ist öffentlich, damit man die Entwicklung verfolgen kann.
-Es wird keine Lizenz erteilt. Über das hinaus, was die Nutzungsbedingungen von
-GitHub anderen GitHub-Nutzern erlauben (ansehen und auf GitHub forken), ist
-jede Nutzung, Vervielfältigung, Änderung, Verbreitung oder Verkauf nur mit
-vorheriger schriftlicher Erlaubnis gestattet.
-
-Bestandteile Dritter behalten ihre eigenen Lizenzen, siehe licenses/.
-```
-
-Bei den anderen beiden Wegen kommt der unveränderte Originaltext in die Datei: [MIT](https://spdx.org/licenses/MIT.html) oder [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
+Texte der anderen Wege, falls später gelockert wird: [MIT](https://spdx.org/licenses/MIT.html), [PolyForm Noncommercial 1.0.0](https://polyformproject.org/licenses/noncommercial/1.0.0/).
